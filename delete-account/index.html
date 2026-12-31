@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FruitSort Data Deletion</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.75;
+      color: #333;
+      background: #f4f8f4;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+    nav { text-align: center; margin-bottom: 24px; font-size: 14px; }
+    nav a { color: #2f8f5b; margin: 0 12px; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    h1 { color: #2f8f5b; font-size: 28px; margin-bottom: 10px; text-align: center; }
+    .last-updated {
+      text-align: center; color: #666; font-size: 14px; margin-bottom: 28px;
+      padding-bottom: 20px; border-bottom: 1px solid #eee;
+    }
+    h2 { color: #1f6b41; font-size: 20px; margin-top: 28px; margin-bottom: 12px; }
+    p { margin-bottom: 14px; }
+    ul { margin-left: 24px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; }
+    .steps { counter-reset: step; list-style: none; margin-left: 0; padding-left: 0; }
+    .steps li { counter-increment: step; margin-bottom: 14px; padding-left: 38px; position: relative; }
+    .steps li::before {
+      content: counter(step); position: absolute; left: 0; top: 0;
+      width: 26px; height: 26px; border-radius: 50%; background: #2f8f5b; color: #fff;
+      text-align: center; line-height: 26px; font-size: 13px; font-weight: 700;
+    }
+    .contact { background: #f1f6f2; padding: 20px; border-radius: 8px; margin-top: 28px; }
+    .contact h2 { margin-top: 0; }
+    @media (max-width: 600px) { .container { padding: 22px; } h1 { font-size: 24px; } }
+    .filing {
+      margin-top: 28px; padding-top: 16px; border-top: 1px solid #eee;
+      color: #8a9499; font-size: 12px; text-align: center;
+    }
+    .filing a { color: #2f8f5b; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../delete-account/">Data Deletion</a>
+      <a href="../support.html">Support</a>
+    </nav>
+    <h1>FruitSort Data Deletion</h1>
+    <p class="last-updated">Last updated: December 31, 2026</p>
+
+    <p>FruitSort has no account system and no server, so there is no account to delete and no data held about you on our side. All of the App's data lives on your device, and you can erase it yourself in one step.</p>
+
+    <h2>Delete all data</h2>
+    <ol class="steps">
+      <li>On your iPhone or iPad, open the App Store app.</li>
+      <li>Tap your account picture in the top-right corner, then tap <strong>FruitSort</strong>.</li>
+      <li>Scroll down and tap <strong>Delete App</strong>, then confirm with <strong>Delete</strong>.</li>
+      <li>Deleting the App removes everything it stored: your level progress, stars, coins, boosters, fruit stamps, and settings.</li>
+    </ol>
+    <p>On an older iOS version, press and hold the FruitSort icon on your Home Screen, tap the <strong>−</strong> badge in the top-left corner, and confirm <strong>Delete</strong>.</p>
+
+    <h2>What is removed</h2>
+    <ul>
+      <li>Level progress: which of the 2,000 levels you have unlocked, and the stars and coins earned in each.</li>
+      <li>Collectibles: fruit stamps in the album, chapter milestones, and daily reward state.</li>
+      <li>Boosters: your undo allowance and booster counters.</li>
+      <li>Settings: sound, music, language, and visual skin preferences.</li>
+    </ul>
+    <p>All of this is stored only in the App's sandbox on your device. Deleting the App erases it permanently and it cannot be recovered.</p>
+
+    <h2>Requesting deletion by email</h2>
+    <p>If you have emailed us for support, you can ask us to delete that correspondence too. Write to <strong>doranetcn@gmail.com</strong> with the subject "Delete my data" and we will remove your email from our records within 30 days.</p>
+
+    <h2>Reinstalling</h2>
+    <p>Reinstalling the App gives you a clean copy. Your previous progress is not restored, because it was never stored anywhere other than the App you deleted.</p>
+
+    <div class="contact">
+      <h2>Contact Us</h2>
+      <p>Email: doranetcn@gmail.com</p>
+    </div>
+
+    <p class="filing">互联网信息服务备案编号：粤ICP备18108971号-7A<br>
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">工信部备案查询</a></p>
+  </div>
+</body>
+</html>
